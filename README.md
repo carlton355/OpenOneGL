@@ -1,1 +1,1 @@
-# Open One Genera; Ledger
+# Open One General Ledger
